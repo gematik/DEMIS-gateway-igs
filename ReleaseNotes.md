@@ -2,6 +2,11 @@
 
 # Release Notes IGS-Gateway
 
+## Release 1.5.3
+- Updated minor/patch versions of dependencies
+- updated spring-parent to 4.1.19
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+
 ## Release 1.5.2
 - add direct loading ValueSets by static URLs
 - Updated minor/patch versions of dependencies
